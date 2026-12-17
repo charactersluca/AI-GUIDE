@@ -7,3 +7,4 @@
 - [2026年Google Antigravity注册、安装使用与防封号全指南](https://github.com/charactersluca/AI-GUIDE/blob/main/google-antigravity-guide-2026.md)
 - [2026年Google AI Studio使用教程：注册登录、模型选择与 API获取](google-ai-studio-guide.md)
 - [Gemini Advanced 订阅付款失败怎么办？常见原因、完整排查与解决方案](https://github.com/charactersluca/AI-GUIDE/blob/main/gemini-advanced-payment-failed.md)
+- [如何设置ChatGPT代理？2027最新GPT网络配置教程](https://github.com/charactersluca/AI-GUIDE/blob/main/how-to-set-up-chatgpt-proxy-2027.md)
