@@ -8,3 +8,4 @@
 - [2026年Google AI Studio使用教程：注册登录、模型选择与 API获取](google-ai-studio-guide.md)
 - [Gemini Advanced 订阅付款失败怎么办？常见原因、完整排查与解决方案](https://github.com/charactersluca/AI-GUIDE/blob/main/gemini-advanced-payment-failed.md)
 - [如何设置ChatGPT代理？2027最新GPT网络配置教程](https://github.com/charactersluca/AI-GUIDE/blob/main/how-to-set-up-chatgpt-proxy-2027.md)
+- [2027年ChatGPT注册使用全攻略：账号注册、网络配置与问题排查](https://github.com/charactersluca/AI-GUIDE/blob/main/how-to-create-a-chatgpt-account-2027.md)
